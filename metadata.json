@@ -1,0 +1,5 @@
+{
+  "name": "Student Analytics Dashboard",
+  "description": "A comprehensive dashboard for visualizing student performance, attendance, and grades from Google Sheets data.",
+  "requestFramePermissions": []
+}
